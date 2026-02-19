@@ -1,0 +1,6 @@
+edsl
+pandas
+matplotlib
+seaborn
+scipy
+numpy
